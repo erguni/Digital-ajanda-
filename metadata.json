@@ -1,0 +1,8 @@
+{
+  "name": "Etkileşimli Dijital Planlayıcı",
+  "description": "Takviminiz, görevleriniz, bütçeniz, ev düzeniniz, menüleriniz, sağlığınız ve seyahatleriniz tek bir yerde — hesap açmadan, cihazınızda saklanan etkileşimli dijital planlayıcı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

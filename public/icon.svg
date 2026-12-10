@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#2D5A47"/>
+  <rect x="116" y="106" width="280" height="300" rx="28" fill="none" stroke="#F8F7F4" stroke-width="24"/>
+  <line x1="116" y1="184" x2="396" y2="184" stroke="#F8F7F4" stroke-width="20"/>
+  <line x1="196" y1="78" x2="196" y2="132" stroke="#F8F7F4" stroke-width="22" stroke-linecap="round"/>
+  <line x1="316" y1="78" x2="316" y2="132" stroke="#F8F7F4" stroke-width="22" stroke-linecap="round"/>
+  <rect x="166" y="230" width="44" height="44" rx="8" fill="#F8F7F4"/>
+  <rect x="234" y="230" width="44" height="44" rx="8" fill="#F8F7F4" opacity="0.65"/>
+  <rect x="302" y="230" width="44" height="44" rx="8" fill="#F8F7F4" opacity="0.65"/>
+  <rect x="166" y="298" width="44" height="44" rx="8" fill="#F8F7F4" opacity="0.65"/>
+  <rect x="234" y="298" width="44" height="44" rx="8" fill="#F8F7F4" opacity="0.65"/>
+  <rect x="302" y="298" width="44" height="44" rx="8" fill="#F8F7F4" opacity="0.35"/>
+</svg>
